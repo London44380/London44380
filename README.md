@@ -70,6 +70,8 @@
 
 ### 🐍 Python Projects  
 
+- **Codack**
+- **Fusible**
 - **SQLLOOK**
 - **ISCSICSI**
 - **BitSearch**
