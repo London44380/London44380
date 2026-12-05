@@ -70,6 +70,7 @@
 
 ### 🐍 Python Projects  
 
+- **Xsplore**
 - **Codack**
 - **Fusible**
 - **SQLLOOK**
