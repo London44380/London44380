@@ -70,6 +70,7 @@
 
 ### 🐍 Python Projects  
 
+- **Silent**
 - **Xsplore**
 - **Codack**
 - **Fusible**
