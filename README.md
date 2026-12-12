@@ -72,6 +72,7 @@
 
 - **Silent**
 - **Xsplore**
+- **PersonaX**
 - **Codack**
 - **Fusible**
 - **SQLLOOK**
