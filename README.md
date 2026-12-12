@@ -70,9 +70,9 @@
 
 ### 🐍 Python Projects  
 
+- **PersonaX**
 - **Silent**
 - **Xsplore**
-- **PersonaX**
 - **Codack**
 - **Fusible**
 - **SQLLOOK**
