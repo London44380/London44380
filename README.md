@@ -70,6 +70,8 @@
 
 ### 🐍 Python Projects  
 
+- **ISODOR**
+- **DOMFINDER**
 - **PersonaX**
 - **Silent**
 - **Xsplore**
