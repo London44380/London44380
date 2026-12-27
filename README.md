@@ -69,6 +69,7 @@
 ### 📲📶 BLEDroid (Proprietary)
 
 ### 🐍 Python Projects  
+- **SMBOING**
 
 - **ISODOR**
 - **DOMFINDER**
@@ -125,7 +126,6 @@
 - **Oinoin**
 - **Sniff**
 - **Kaboom**
-- **SMBOING**
 
 ### 🇨🇭 C++ Project
 
