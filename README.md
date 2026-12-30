@@ -69,6 +69,8 @@
 ### 📲📶 BLEDroid (Proprietary)
 
 ### 🐍 Python Projects  
+- **THEMASK**
+
 - **SMBOING**
 
 - **ISODOR**
